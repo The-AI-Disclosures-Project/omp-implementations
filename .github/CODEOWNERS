@@ -1,0 +1,10 @@
+# Area ownership for omp-implementations (aligned with MAINTAINERS.md).
+# Replace or add handles once each owner confirms participation.
+
+*                       @onlydole @SrulyRosenblat
+/registry/              @onlydole
+/sdks/                  @duncan @SrulyRosenblat
+/adapters/              @duncan @SrulyRosenblat
+/tools/                 @EconoBen @onlydole
+/prototypes/            @Vasilije1990 @SrulyRosenblat
+/.github/               @onlydole @SrulyRosenblat

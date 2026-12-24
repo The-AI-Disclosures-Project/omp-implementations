@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/The-AI-Disclosures-Project/omp-implementations/main/registry/schema.json",
+  "title": "OMP Implementation Registry Entry",
+  "description": "Manifest describing an open-source, closed-source, or company-backed implementation of the Open Memory Protocol (OMP). Entries are self-reported and do not imply endorsement or verified compatibility.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "kind",
+    "description",
+    "maintainers",
+    "omp_spec_version",
+    "surfaces",
+    "status",
+    "license",
+    "conformance"
+  ],
+  "anyOf": [
+    { "required": ["repository"] },
+    { "required": ["website"] }
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1",
+      "description": "Registry manifest schema version."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{1,62}$",
+      "description": "Unique lowercase slug matching the manifest filename (registry/<id>.json)."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "description": "Display name of the implementation."
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "native-store",
+        "adapter",
+        "sdk",
+        "server",
+        "conformance-tool",
+        "prototype"
+      ],
+      "description": "Primary role of this implementation in the OMP ecosystem."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 240,
+      "description": "One- or two-sentence plain-language summary of what this implementation does."
+    },
+    "repository": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "description": "Public source code repository URL (HTTPS)."
+    },
+    "website": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "description": "Project homepage or product documentation URL (HTTPS)."
+    },
+    "maintainers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Maintainer person or organization name."
+          },
+          "github": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$",
+            "description": "GitHub username or organization (without @)."
+          },
+          "organization": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Affiliated organization, if any."
+          }
+        }
+      }
+    },
+    "omp_spec_version": {
+      "type": "string",
+      "pattern": "^(0\\.[0-9]+(\\.[0-9]+)?|1\\.[0-9]+(\\.[0-9]+)?|pre-1\\.0)$",
+      "description": "OMP specification version targeted (for example, '0.6.1' or '1.0')."
+    },
+    "surfaces": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": ["spec", "runtime", "binding"]
+      },
+      "description": "Which OMP specification surfaces this implementation targets."
+    },
+    "profiles": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "minimal",
+          "audit",
+          "markdown-loading",
+          "federation-binding",
+          "runtime",
+          "runtime-passive",
+          "passive-only",
+          "shared-memory",
+          "sync"
+        ]
+      },
+      "description": "Declared conformance profiles supported (self-reported)."
+    },
+    "languages": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Implementation language(s), for example ['Python', 'TypeScript']."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["experimental", "beta", "stable", "archived"],
+      "description": "Maturity of the implementation."
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1,
+      "description": "SPDX license identifier (for example 'Apache-2.0', 'MIT') or 'Proprietary'."
+    },
+    "license_url": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "description": "Direct HTTPS link to license text or terms of service."
+    },
+    "implementation_report_url": {
+      "type": "string",
+      "pattern": "^https://github\\.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/[0-9]+$",
+      "description": "Optional link to an Implementation Report discussion in Open-Memory-Protocol."
+    },
+    "distribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Optional package or install metadata for automated discovery.",
+      "properties": {
+        "pypi": { "type": "string", "minLength": 1 },
+        "npm": { "type": "string", "minLength": 1 },
+        "cargo": { "type": "string", "minLength": 1 },
+        "docker": { "type": "string", "minLength": 1 },
+        "hosted": { "type": "string", "pattern": "^https://[^\\s]+$" }
+      }
+    },
+    "conformance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["self_reported"],
+      "properties": {
+        "self_reported": {
+          "type": "boolean",
+          "const": true,
+          "description": "Must be true until automated OMPI conformance verification is active."
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 240,
+          "description": "Optional brief note on what was tested or which parts are partial."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Propose a protocol change
+    url: https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/issues/new/choose
+    about: Changes to SPEC.md, RUNTIME.md, or BINDING.md belong in the Open-Memory-Protocol spec repository.
+  - name: Post an implementation report
+    url: https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/new?category=implementation-report
+    about: Built something against OMP? Share what mapped cleanly and what didn't in Discussions.
+  - name: Register an external implementation
+    url: https://github.com/The-AI-Disclosures-Project/omp-implementations/blob/main/registry/README.md
+    about: Independent implementations register via a PR adding registry/<id>.json (no issue needed).

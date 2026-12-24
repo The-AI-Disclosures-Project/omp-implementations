@@ -16,9 +16,18 @@ Independent implementations should stay in their own repositories (or product do
 ## Repository layout
 
 ```text
-registry/     JSON manifests listing implementations (one file per entry) and schema.json
-prototypes/   experimental servers, stores, sync and exchange sketches
-adapters/     shared converters between a harness or tool's memory and OMP
-sdks/         shared client and interchange libraries
-tools/        conformance tests, validators, evals, and shared fixtures
+registry/         JSON manifests listing implementations (one file per entry), schema.json, and index.json
+prototypes/       experimental servers, stores, sync and exchange sketches
+adapters/         shared converters between a harness or tool's memory and OMP
+sdks/             shared client and interchange libraries
+tools/            conformance tests, validators, evals, and shared fixtures
 ```
+
+## Contributing and governance
+
+- **How to contribute:** [CONTRIBUTING.md](CONTRIBUTING.md) (registering an implementation, proposing shared code, DCO sign-off, and AI policy)
+- **Area owners:** [MAINTAINERS.md](MAINTAINERS.md)
+- **Security:** [SECURITY.md](SECURITY.md)
+- **Code of conduct:** [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- **License:** [Apache 2.0](LICENSE)
+
