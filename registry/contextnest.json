@@ -1,0 +1,26 @@
+{
+  "schema_version": "1",
+  "id": "contextnest",
+  "name": "ContextNest",
+  "kind": "adapter",
+  "description": "Versioned markdown context store (ctx CLI) with an OMP v0.6 exchange bridge and RUNTIME v0.1 stdio MCP server.",
+  "repository": "https://github.com/PromptOwl/ContextNest",
+  "maintainers": [
+    {
+      "name": "Misha Sulpovar",
+      "github": "mishamake",
+      "organization": "PromptOwl"
+    }
+  ],
+  "omp_spec_version": "0.6",
+  "surfaces": ["spec", "runtime"],
+  "profiles": ["minimal", "runtime"],
+  "languages": ["TypeScript", "Python"],
+  "status": "experimental",
+  "license": "AGPL-3.0",
+  "implementation_report_url": "https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/127",
+  "conformance": {
+    "self_reported": true,
+    "notes": "Exchange bundle export/import plus RUNTIME v0.1 MCP bridge (remember, recall, lookup by rev)."
+  }
+}

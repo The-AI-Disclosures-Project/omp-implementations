@@ -1,0 +1,26 @@
+{
+  "schema_version": "1",
+  "id": "protocol-chaos",
+  "name": "Protocol Chaos",
+  "kind": "server",
+  "description": "Reference MCP memory server and conformance suite sharing long-lived structured records across AI assistants with OMP interoperability.",
+  "repository": "https://github.com/chaos-xxl/protocol-chaos",
+  "website": "https://chaos-xxl.github.io/protocol-chaos/",
+  "maintainers": [
+    {
+      "name": "chaos-xxl",
+      "github": "chaos-xxl"
+    }
+  ],
+  "omp_spec_version": "0.6.1",
+  "surfaces": ["spec", "runtime"],
+  "profiles": ["minimal", "runtime", "runtime-passive"],
+  "languages": ["Python", "JavaScript"],
+  "status": "experimental",
+  "license": "Apache-2.0",
+  "implementation_report_url": "https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/133",
+  "conformance": {
+    "self_reported": true,
+    "notes": "Tested against SPEC v0.6.1 and RUNTIME v0.1, including session-start hook measurements."
+  }
+}

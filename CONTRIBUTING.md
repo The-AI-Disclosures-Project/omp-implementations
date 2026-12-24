@@ -8,6 +8,8 @@ This repository holds shared, vendor-neutral code and the implementations regist
 
 ## Ways to contribute here
 
+New partner or vendor? Start with the [Partner Onboarding Guide](ONBOARDING.md).
+
 ### 1. Register an independent implementation
 
 Keep your implementation in your own repository or product documentation, and open a PR adding one JSON file at `registry/<id>.json`.

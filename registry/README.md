@@ -7,7 +7,15 @@ Directory of open-source, closed-source, and company-backed implementations of t
 ## Listed implementations
 
 <!-- REGISTRY_INDEX_START -->
-_No implementations registered yet. Open a PR adding `registry/<id>.json` to list yours._
+| Implementation | Kind | OMP Spec | Surfaces | Status | Maintainer(s) | Links |
+|---|---|---|---|---|---|---|
+| **Cognee** | `native-store` | `0.6.1` | spec, runtime | experimental | Vasilije Markovic (`@Vasilije1990`) | [repo](https://github.com/topoteretes/cognee) · [docs](https://www.cognee.ai) · [manifest](cognee.json) |
+| **ContextNest** | `adapter` | `0.6` | spec, runtime | experimental | Misha Sulpovar (`@mishamake`) | [repo](https://github.com/PromptOwl/ContextNest) · [report](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/127) · [manifest](contextnest.json) |
+| **DARE (Carnegie Mellon University)** | `native-store` | `0.6.1` | spec, runtime | experimental | Farhat (`@farhat-is-coding`) | [repo](https://github.com/cmudco/dare-backend) · [docs](https://dare.cmu.edu/docs/) · [report](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/128) · [manifest](dare-cmu.json) |
+| **MacPaw Portable Memory (.mem)** | `sdk` | `0.6` | spec | experimental | Sergii Krivoblotsky (`@Krivoblotsky`), Maksym Kotliar (`@MaximKotliar`) | [repo](https://github.com/MacPaw/portable-memory) · [docs](https://research.macpaw.com/publications/portable-memory) · [report](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/130) · [manifest](macpaw-portable-memory.json) |
+| **OMP Cloudflare Workers Example** | `prototype` | `0.5` | spec | experimental | Irvine Broque (`@irvinebroque`) | [repo](https://github.com/irvinebroque/omp-cloudflare) · [docs](https://omp-cloudflare.roundtrip.workers.dev) · [manifest](omp-cloudflare.json) |
+| **OMP Multi-Agent Attribution Prototype** | `prototype` | `0.6.1` | spec, runtime | experimental | Angelina Yang (`@angelina-yang`) | [repo](https://github.com/angelina-yang/omp-multi-agent-attribution) · [report](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/125) · [manifest](omp-multi-agent-attribution.json) |
+| **Protocol Chaos** | `server` | `0.6.1` | spec, runtime | experimental | chaos-xxl (`@chaos-xxl`) | [repo](https://github.com/chaos-xxl/protocol-chaos) · [docs](https://chaos-xxl.github.io/protocol-chaos/) · [report](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/133) · [manifest](protocol-chaos.json) |
 <!-- REGISTRY_INDEX_END -->
 
 Machine-readable compiled index: [`index.json`](index.json).

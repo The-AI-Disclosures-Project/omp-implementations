@@ -1,0 +1,25 @@
+{
+  "schema_version": "1",
+  "id": "omp-multi-agent-attribution",
+  "name": "OMP Multi-Agent Attribution Prototype",
+  "kind": "prototype",
+  "description": "Standalone Python prototype and 6-scenario test suite exploring multi-agent attribution across OMP remember, recall, and lookup calls.",
+  "repository": "https://github.com/angelina-yang/omp-multi-agent-attribution",
+  "maintainers": [
+    {
+      "name": "Angelina Yang",
+      "github": "angelina-yang"
+    }
+  ],
+  "omp_spec_version": "0.6.1",
+  "surfaces": ["spec", "runtime"],
+  "profiles": ["minimal", "runtime"],
+  "languages": ["Python"],
+  "status": "experimental",
+  "license": "Apache-2.0",
+  "implementation_report_url": "https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/125",
+  "conformance": {
+    "self_reported": true,
+    "notes": "Executable 6-scenario pytest suite targeting SPEC v0.6.1 and RUNTIME v0.1."
+  }
+}

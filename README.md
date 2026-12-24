@@ -25,7 +25,9 @@ tools/            conformance tests, validators, evals, and shared fixtures
 
 ## Contributing and governance
 
+- **Partner onboarding:** [ONBOARDING.md](ONBOARDING.md) (30-minute quickstart to validate, register, and report)
 - **How to contribute:** [CONTRIBUTING.md](CONTRIBUTING.md) (registering an implementation, proposing shared code, DCO sign-off, and AI policy)
+- **Machine-readable registry feed:** `https://the-ai-disclosures-project.github.io/omp-implementations/index.json` (published via GitHub Pages from [`registry/index.json`](registry/index.json))
 - **Area owners:** [MAINTAINERS.md](MAINTAINERS.md)
 - **Security:** [SECURITY.md](SECURITY.md)
 - **Code of conduct:** [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)

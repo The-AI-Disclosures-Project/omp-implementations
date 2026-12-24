@@ -1,0 +1,27 @@
+{
+  "schema_version": "1",
+  "id": "dare-cmu",
+  "name": "DARE (Carnegie Mellon University)",
+  "kind": "native-store",
+  "description": "Open-source AI platform for education with OMP v0.6.1 bundle export/import, checksum verification, tombstones, and human-reviewed promotion.",
+  "repository": "https://github.com/cmudco/dare-backend",
+  "website": "https://dare.cmu.edu/docs/",
+  "maintainers": [
+    {
+      "name": "Farhat",
+      "github": "farhat-is-coding",
+      "organization": "Carnegie Mellon University"
+    }
+  ],
+  "omp_spec_version": "0.6.1",
+  "surfaces": ["spec", "runtime"],
+  "profiles": ["minimal", "shared-memory"],
+  "languages": ["Python"],
+  "status": "experimental",
+  "license": "AGPL-3.0",
+  "implementation_report_url": "https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/128",
+  "conformance": {
+    "self_reported": true,
+    "notes": "Exports and imports 11 memory formats against SPEC v0.6.1 with checksum and tombstone handling."
+  }
+}

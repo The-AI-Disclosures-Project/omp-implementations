@@ -1,6 +1,251 @@
 {
   "schema_version": "1",
   "self_reported_disclaimer": "Entries are self-reported by their maintainers and do not imply OMPI endorsement or verified compatibility.",
-  "count": 0,
-  "implementations": []
+  "count": 7,
+  "implementations": [
+    {
+      "schema_version": "1",
+      "id": "cognee",
+      "name": "Cognee",
+      "kind": "native-store",
+      "description": "Open-source AI memory engine implementing the OMP interchange format and runtime surface.",
+      "repository": "https://github.com/topoteretes/cognee",
+      "website": "https://www.cognee.ai",
+      "maintainers": [
+        {
+          "name": "Vasilije Markovic",
+          "github": "Vasilije1990",
+          "organization": "Cognee"
+        }
+      ],
+      "omp_spec_version": "0.6.1",
+      "surfaces": [
+        "spec",
+        "runtime"
+      ],
+      "profiles": [
+        "minimal",
+        "runtime"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "status": "experimental",
+      "license": "Apache-2.0",
+      "conformance": {
+        "self_reported": true,
+        "notes": "Working OMP v0.1 runtime and exchange implementation (tracked in Open-Memory-Protocol#74)."
+      }
+    },
+    {
+      "schema_version": "1",
+      "id": "contextnest",
+      "name": "ContextNest",
+      "kind": "adapter",
+      "description": "Versioned markdown context store (ctx CLI) with an OMP v0.6 exchange bridge and RUNTIME v0.1 stdio MCP server.",
+      "repository": "https://github.com/PromptOwl/ContextNest",
+      "maintainers": [
+        {
+          "name": "Misha Sulpovar",
+          "github": "mishamake",
+          "organization": "PromptOwl"
+        }
+      ],
+      "omp_spec_version": "0.6",
+      "surfaces": [
+        "spec",
+        "runtime"
+      ],
+      "profiles": [
+        "minimal",
+        "runtime"
+      ],
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "status": "experimental",
+      "license": "AGPL-3.0",
+      "implementation_report_url": "https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/127",
+      "conformance": {
+        "self_reported": true,
+        "notes": "Exchange bundle export/import plus RUNTIME v0.1 MCP bridge (remember, recall, lookup by rev)."
+      }
+    },
+    {
+      "schema_version": "1",
+      "id": "dare-cmu",
+      "name": "DARE (Carnegie Mellon University)",
+      "kind": "native-store",
+      "description": "Open-source AI platform for education with OMP v0.6.1 bundle export/import, checksum verification, tombstones, and human-reviewed promotion.",
+      "repository": "https://github.com/cmudco/dare-backend",
+      "website": "https://dare.cmu.edu/docs/",
+      "maintainers": [
+        {
+          "name": "Farhat",
+          "github": "farhat-is-coding",
+          "organization": "Carnegie Mellon University"
+        }
+      ],
+      "omp_spec_version": "0.6.1",
+      "surfaces": [
+        "spec",
+        "runtime"
+      ],
+      "profiles": [
+        "minimal",
+        "shared-memory"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "status": "experimental",
+      "license": "AGPL-3.0",
+      "implementation_report_url": "https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/128",
+      "conformance": {
+        "self_reported": true,
+        "notes": "Exports and imports 11 memory formats against SPEC v0.6.1 with checksum and tombstone handling."
+      }
+    },
+    {
+      "schema_version": "1",
+      "id": "macpaw-portable-memory",
+      "name": "MacPaw Portable Memory (.mem)",
+      "kind": "sdk",
+      "description": "Python and Swift SDKs with bidirectional OMP v0.6 bundle export and import adapters for Portable Memory (.mem) bundles.",
+      "repository": "https://github.com/MacPaw/portable-memory",
+      "website": "https://research.macpaw.com/publications/portable-memory",
+      "maintainers": [
+        {
+          "name": "Sergii Krivoblotsky",
+          "github": "Krivoblotsky",
+          "organization": "MacPaw"
+        },
+        {
+          "name": "Maksym Kotliar",
+          "github": "MaximKotliar",
+          "organization": "MacPaw"
+        }
+      ],
+      "omp_spec_version": "0.6",
+      "surfaces": [
+        "spec"
+      ],
+      "profiles": [
+        "minimal"
+      ],
+      "languages": [
+        "Python",
+        "Swift"
+      ],
+      "status": "experimental",
+      "license": "MIT",
+      "implementation_report_url": "https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/130",
+      "conformance": {
+        "self_reported": true,
+        "notes": "Bidirectional v0.6 adapter; 5 fixture bundles (48 memories) validated against PRE-v1 JSON Schemas."
+      }
+    },
+    {
+      "schema_version": "1",
+      "id": "omp-cloudflare",
+      "name": "OMP Cloudflare Workers Example",
+      "kind": "prototype",
+      "description": "OMP gateway and memory store example running on Cloudflare Workers backed by Cloudflare Artifacts storage.",
+      "repository": "https://github.com/irvinebroque/omp-cloudflare",
+      "website": "https://omp-cloudflare.roundtrip.workers.dev",
+      "maintainers": [
+        {
+          "name": "Irvine Broque",
+          "github": "irvinebroque",
+          "organization": "Cloudflare"
+        }
+      ],
+      "omp_spec_version": "0.5",
+      "surfaces": [
+        "spec"
+      ],
+      "profiles": [
+        "minimal"
+      ],
+      "languages": [
+        "TypeScript"
+      ],
+      "status": "experimental",
+      "license": "Apache-2.0",
+      "conformance": {
+        "self_reported": true,
+        "notes": "Targets the v0.5 minimal profile on Cloudflare Workers."
+      }
+    },
+    {
+      "schema_version": "1",
+      "id": "omp-multi-agent-attribution",
+      "name": "OMP Multi-Agent Attribution Prototype",
+      "kind": "prototype",
+      "description": "Standalone Python prototype and 6-scenario test suite exploring multi-agent attribution across OMP remember, recall, and lookup calls.",
+      "repository": "https://github.com/angelina-yang/omp-multi-agent-attribution",
+      "maintainers": [
+        {
+          "name": "Angelina Yang",
+          "github": "angelina-yang"
+        }
+      ],
+      "omp_spec_version": "0.6.1",
+      "surfaces": [
+        "spec",
+        "runtime"
+      ],
+      "profiles": [
+        "minimal",
+        "runtime"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "status": "experimental",
+      "license": "Apache-2.0",
+      "implementation_report_url": "https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/125",
+      "conformance": {
+        "self_reported": true,
+        "notes": "Executable 6-scenario pytest suite targeting SPEC v0.6.1 and RUNTIME v0.1."
+      }
+    },
+    {
+      "schema_version": "1",
+      "id": "protocol-chaos",
+      "name": "Protocol Chaos",
+      "kind": "server",
+      "description": "Reference MCP memory server and conformance suite sharing long-lived structured records across AI assistants with OMP interoperability.",
+      "repository": "https://github.com/chaos-xxl/protocol-chaos",
+      "website": "https://chaos-xxl.github.io/protocol-chaos/",
+      "maintainers": [
+        {
+          "name": "chaos-xxl",
+          "github": "chaos-xxl"
+        }
+      ],
+      "omp_spec_version": "0.6.1",
+      "surfaces": [
+        "spec",
+        "runtime"
+      ],
+      "profiles": [
+        "minimal",
+        "runtime",
+        "runtime-passive"
+      ],
+      "languages": [
+        "Python",
+        "JavaScript"
+      ],
+      "status": "experimental",
+      "license": "Apache-2.0",
+      "implementation_report_url": "https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/133",
+      "conformance": {
+        "self_reported": true,
+        "notes": "Tested against SPEC v0.6.1 and RUNTIME v0.1, including session-start hook measurements."
+      }
+    }
+  ]
 }
