@@ -1,0 +1,32 @@
+{
+  "schema_version": "1",
+  "id": "macpaw-portable-memory",
+  "name": "MacPaw Portable Memory (.mem)",
+  "kind": "sdk",
+  "description": "Python and Swift SDKs with bidirectional OMP v0.6 bundle export and import adapters for Portable Memory (.mem) bundles.",
+  "repository": "https://github.com/MacPaw/portable-memory",
+  "website": "https://research.macpaw.com/publications/portable-memory",
+  "maintainers": [
+    {
+      "name": "Sergii Krivoblotsky",
+      "github": "Krivoblotsky",
+      "organization": "MacPaw"
+    },
+    {
+      "name": "Maksym Kotliar",
+      "github": "MaximKotliar",
+      "organization": "MacPaw"
+    }
+  ],
+  "omp_spec_version": "0.6",
+  "surfaces": ["spec"],
+  "profiles": ["minimal"],
+  "languages": ["Python", "Swift"],
+  "status": "experimental",
+  "license": "MIT",
+  "implementation_report_url": "https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/discussions/130",
+  "conformance": {
+    "self_reported": true,
+    "notes": "Bidirectional v0.6 adapter; 5 fixture bundles (48 memories) validated against PRE-v1 JSON Schemas."
+  }
+}

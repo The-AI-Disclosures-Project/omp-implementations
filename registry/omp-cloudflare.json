@@ -1,0 +1,26 @@
+{
+  "schema_version": "1",
+  "id": "omp-cloudflare",
+  "name": "OMP Cloudflare Workers Example",
+  "kind": "prototype",
+  "description": "OMP gateway and memory store example running on Cloudflare Workers backed by Cloudflare Artifacts storage.",
+  "repository": "https://github.com/irvinebroque/omp-cloudflare",
+  "website": "https://omp-cloudflare.roundtrip.workers.dev",
+  "maintainers": [
+    {
+      "name": "Irvine Broque",
+      "github": "irvinebroque",
+      "organization": "Cloudflare"
+    }
+  ],
+  "omp_spec_version": "0.5",
+  "surfaces": ["spec"],
+  "profiles": ["minimal"],
+  "languages": ["TypeScript"],
+  "status": "experimental",
+  "license": "Apache-2.0",
+  "conformance": {
+    "self_reported": true,
+    "notes": "Targets the v0.5 minimal profile on Cloudflare Workers."
+  }
+}

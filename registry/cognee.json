@@ -1,0 +1,26 @@
+{
+  "schema_version": "1",
+  "id": "cognee",
+  "name": "Cognee",
+  "kind": "native-store",
+  "description": "Open-source AI memory engine implementing the OMP interchange format and runtime surface.",
+  "repository": "https://github.com/topoteretes/cognee",
+  "website": "https://www.cognee.ai",
+  "maintainers": [
+    {
+      "name": "Vasilije Markovic",
+      "github": "Vasilije1990",
+      "organization": "Cognee"
+    }
+  ],
+  "omp_spec_version": "0.6.1",
+  "surfaces": ["spec", "runtime"],
+  "profiles": ["minimal", "runtime"],
+  "languages": ["Python"],
+  "status": "experimental",
+  "license": "Apache-2.0",
+  "conformance": {
+    "self_reported": true,
+    "notes": "Working OMP v0.1 runtime and exchange implementation (tracked in Open-Memory-Protocol#74)."
+  }
+}
