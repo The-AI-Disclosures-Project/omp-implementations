@@ -1,0 +1,49 @@
+name: Shared code proposal
+description: Propose a new shared adapter, SDK, prototype, or conformance tool for this repository
+title: "[Proposal] "
+labels: ["kind/proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Use this form for **shared, vendor-neutral code** to be hosted under Apache 2.0 in `prototypes/`, `adapters/`, `sdks/`, or `tools/`.
+        Independent implementations should stay in their own repo and open a PR to `registry/`.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary (about 100 words)
+      description: What you want to build, why it should be shared here rather than an external repo, and who will maintain it.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Target folder
+      options:
+        - adapters/
+        - sdks/
+        - tools/
+        - prototypes/
+    validations:
+      required: true
+  - type: input
+    id: spec_version
+    attributes:
+      label: Target OMP spec version and profiles
+      placeholder: "e.g., SPEC v0.6.1, RUNTIME v0.1 (minimal, runtime)"
+    validations:
+      required: true
+  - type: input
+    id: maintainer
+    attributes:
+      label: Proposed owner / maintainer
+      description: GitHub handle(s) willing to maintain this folder.
+    validations:
+      required: true
+  - type: input
+    id: ai_use
+    attributes:
+      label: AI use
+      description: Name the tool and what it did, or write "None".
+    validations:
+      required: true

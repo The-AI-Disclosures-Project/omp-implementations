@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a bug in shared code, conformance tooling, or the implementations registry
+title: "[Bug] "
+labels: ["kind/bug"]
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Component / folder
+      placeholder: "e.g., registry/schema.json, tools/validate_registry.py, adapters/..."
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened
+      description: Short summary of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Commands, inputs, and environment details.
+    validations:
+      required: true
+  - type: input
+    id: ai_use
+    attributes:
+      label: AI use
+      description: Name the tool and what it did, or write "None".
