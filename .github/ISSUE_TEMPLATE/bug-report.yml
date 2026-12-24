@@ -1,7 +1,7 @@
 name: Bug report
 description: Report a bug in shared code, conformance tooling, or the implementations registry
 title: "[Bug] "
-labels: ["bug"]
+labels: ["kind/bug"]
 body:
   - type: input
     id: component

@@ -1,7 +1,7 @@
 name: Shared code proposal
 description: Propose a new shared adapter, SDK, prototype, or conformance tool for this repository
 title: "[Proposal] "
-labels: ["enhancement"]
+labels: ["kind/proposal"]
 body:
   - type: markdown
     attributes:
