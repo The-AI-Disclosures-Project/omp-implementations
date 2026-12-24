@@ -6,14 +6,14 @@ One approval from the area owner (or a repo maintainer) merges non-breaking PRs 
 
 ## Area owners
 
-| Area | Path(s) | Owner(s) | GitHub | Organization |
-|---|---|---|---|---|
-| Repository, registry, and partner onboarding | `registry/`, repo docs & templates | Taylor Dolezal | `@onlydole` | Dosu |
-| SDKs and shared adapters | `sdks/`, `adapters/` | Duncan Davidson, Sruly Rosenblat | `@duncan`, `@SrulyRosenblat` | Independent, AI Disclosures Project |
-| Conformance tests and validation tooling | `tools/` | Ben Labaschin, Maciej Kozik | `@EconoBen`, _(handle TBC)_ | Independent, ElevenLabs |
-| Reference memory server and runtime prototypes | `prototypes/` | Vasilije Markovic | `@Vasilije1990` | Cognee |
+> **Note:** Proposed area owners below are synced from the Q1/Q2 2027 division-of-labor draft. Each maintainer confirms or updates their own row by PR (per `GOVERNANCE.md`).
 
-<!-- Confirm each contributor's opt-in and fill in any TBC GitHub handles before treating this table as final. -->
+| Area | Path(s) | Owner(s) | GitHub | Organization | Status |
+|---|---|---|---|---|---|
+| Repository, registry, and partner onboarding | `registry/`, repo docs & templates | Taylor Dolezal | `@onlydole` | Dosu | Confirmed |
+| SDKs and shared adapters | `sdks/`, `adapters/` | Duncan Davidson, Sruly Rosenblat | `@duncan`, `@SrulyRosenblat` | Independent, AI Disclosures Project | Proposed |
+| Conformance tests and validation tooling | `tools/` | Ben Labaschin, Maciej Kozik | `@EconoBen`, `@maciejk-eleven` | Independent, ElevenLabs | Proposed |
+| Reference memory server and runtime prototypes | `prototypes/` | Vasilije Markovic | `@Vasilije1990` | Cognee | Proposed |
 
 ## Adding or updating maintainers
 
